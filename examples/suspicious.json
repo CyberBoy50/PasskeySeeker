@@ -1,0 +1,9 @@
+{
+  "id": "EBESExQVFhcYGRobHB0eHyAhIiMkJSYnKCkqKywtLi8",
+  "type": "public-key",
+  "response": {
+    "clientDataJSON": "eyJ0eXBlIjogIndlYmF1dGhuLmdldCIsICJjaGFsbGVuZ2UiOiAiYzJodmNuUSIsICJvcmlnaW4iOiAiaHR0cHM6Ly9ldmlsLWV4YW1wbGUuY29tIiwgImNyb3NzT3JpZ2luIjogZmFsc2V9",
+    "authenticatorData": "o3mm9u6vuaVeN4wRgDTidR5oL6ufLTCrE9ISVYbOGUcFAAAABQ",
+    "signature": "MDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMA"
+  }
+}
